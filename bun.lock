@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "ndd-st",
+      "dependencies": {
+        "@spirobel/mininext": "^0.9.2",
+      },
+    },
+  },
+  "packages": {
+    "@spirobel/mininext": ["@spirobel/mininext@0.9.2", "", {}, "sha512-B2uJ8UbM+b1f9rvydfOJsXSzJ3hVSvXt3Li0/QEiz6cH8JkUWpMEI2Sz4UVjBhNtE/NPSl6UURzF71KLvxcEng=="],
+  }
+}
