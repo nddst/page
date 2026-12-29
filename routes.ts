@@ -28,6 +28,6 @@ export function makeRoutes() {
   return {
     ...skeleton.static_routes,
     "/": () => page("New Decentralized Development", homePage()),
-    "/statements/1": () => page("Forthcoming Statement — New Decentralized Development", statement1Page()),
+    "/statements/1": () => page("Forthcoming statement", statement1Page()),
   };
 }

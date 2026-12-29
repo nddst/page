@@ -149,6 +149,49 @@ a:focus-visible {
   }
 }
 
+@media (min-width: 768px) {
+  body {
+    font-size: 1.125rem;
+  }
+
+  main {
+    max-width: 43rem;
+  }
+
+  .logo {
+    font-size: 1.375rem;
+    margin-bottom: 2rem;
+  }
+
+  h2 {
+    font-size: 1.03125rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  body {
+    font-size: 1.25rem;
+  }
+
+  main {
+    max-width: 47rem;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+    margin-bottom: 2.25rem;
+  }
+
+  h2 {
+    font-size: 1.125rem;
+  }
+
+  section {
+    margin-top: 3.75rem;
+    padding-top: 1.75rem;
+  }
+}
+
 @media print {
   main {
     padding-top: 0;
