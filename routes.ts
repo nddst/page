@@ -1,6 +1,7 @@
 import { html, type MiniHtmlString } from "@spirobel/mininext";
 import { homePage } from "./pages/home";
 import { statement1Page } from "./pages/statement1";
+import { vulnerability1Page } from "./pages/vulnerability1";
 
 const skeleton = await html`<!doctype html>
   <html lang="en">
@@ -29,5 +30,6 @@ export function makeRoutes() {
     ...skeleton.static_routes,
     "/": () => page("New Decentralized Development", homePage()),
     "/statements/1": () => page("Forthcoming statement", statement1Page()),
+    "/vulnerability-assessments/1": () => page("Bittensor post-quantum migration exploit", vulnerability1Page()),
   };
 }

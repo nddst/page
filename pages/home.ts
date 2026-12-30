@@ -15,5 +15,12 @@ export function homePage() {
         <p class="statement-entry"><a href="/statements/1">Forthcoming statement</a></p>
       </div>
     </section>
+
+    <section aria-labelledby="vulnerability-assessments">
+      <h2 id="vulnerability-assessments">Vulnerability assessments</h2>
+      <div class="statements-list">
+        <p class="statement-entry"><a href="/vulnerability-assessments/1">Bittensor post-quantum migration exploit</a></p>
+      </div>
+    </section>
   </main>`;
 }
